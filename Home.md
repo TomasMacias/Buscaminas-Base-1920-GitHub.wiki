@@ -11,6 +11,6 @@
 
 # Contenidos de la Wiki del buscaminas.
 + [Manual de usuario](https://github.com/TomasMacias/Buscaminas-Base-1920-GitHub/wiki/Manual-de-usuario)
-+ Manual de instalación.
++ [Manual de instalacion](https://github.com/TomasMacias/Buscaminas-Base-1920-GitHub/wiki/Manual-de-Instalaci%C3%B3n)
 + Mejoras propuestas.
 + Pagina web del autor.
